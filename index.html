@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shreyasi Mirdha | Professional Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="logo">SM<span>.</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#Education">Education</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content reveal">
+            <p class="greeting">Hello, I am</p>
+            <h1>Shreyasi Mirdha</h1>
+            <h2 class="typing-text">I am a <span id="typewriter"></span><span class="cursor">|</span></h2>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fas fa-envelope"></i></a>
+            </div>
+            <a href="#projects" class="btn">View Portfolio</a>
+        </div>
+
+        <div class="hero-image reveal">
+            <img src="data:image/jpeg;base64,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" alt="Shreyasi Mirdha" class="profile-img">
+        </div>
+    </section>
+
+    
+
+    <!-- About Section -->
+    <section id="about" class="about section-padding">
+        <div class="container reveal">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <!-- Updated title here -->
+                    <p>I am a detail-oriented full stack web developer studying at GM University in Sambalpur. I specialize in crafting clean, responsive, and user-centric digital experiences from the front-end to the back-end. My technical foundation spans modern web technologies, low-level programming, and structural logic.</p>
+                    
+                <div class="skills-container">
+                    <h3>Technical Arsenal</h3>
+                    <div class="skills-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>Python</span>
+                        <span>JavaScript</span>
+                        <span>C</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resume / Education Section -->
+    <section id="Education" class="Education section-padding bg-light">
+        <div class="container reveal">
+            <h2 class="section-title">Education and Skills</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Undergraduate Studies</h3>
+                        <h4>GM University, Sambalpur</h4>
+                        <p>Pursuing comprehensive studies with a strong foundation in modern web development, microprocessors, and microcontrollers.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Skills and Certifications</h3>
+                        <h4>Full Stack Web Development Certification</h4>
+                        <p>Certified Full Stack Developer specializing in responsive interfaces and robust backend logic using modern web technologies, Python, and C.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--Projects Section  -->
+    <section id="projects" class="projects section-padding">
+        <div class="container reveal">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="project-grid">
+                <div class="project-card">
+                    <div class="project-info">
+                        <h3>Interactive Web Portfolio</h3>
+                        <p>A fully responsive, high-performance personal portfolio utilizing CSS Grid, Flexbox, and JavaScript Intersection Observers for scroll animations.</p>
+                        <div class="tech-stack">
+                            <span>HTML</span><span>CSS</span><span>JS</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-info">
+                        <h3>Resume developed</h3>
+                        <p>Developed a highly customizable, professionally formatted resume template utilizing LaTeX and Overleaf for precise typographic control and clean layout structuring.</p>
+                        <div class="tech-stack">
+                            <span>LaTeX</span><span>Overleaf</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-info">
+                        <h3>Native place website</h3>
+                        <p>Designed and developed a responsive, localized community website dedicated to showcasing the culture, geography, and real-time updates of the Bandhabahal region.</p>
+                        <div class="tech-stack">
+                            <span>Design</span><span>CSS</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section-padding bg-light">
+        <div class="container reveal">
+            <h2 class="section-title">Let's Connect</h2>
+            <p class="contact-subtitle">Currently open for new opportunities and collaborations.</p>
+            <form class="contact-form" id="contactForm">
+                <div class="input-group">
+                    <input type="text" placeholder="Name" required>
+                    <input type="email" placeholder="Email" required>
+                </div>
+                <input type="text" placeholder="Subject" required>
+                <textarea placeholder="Your Message" rows="6" required></textarea>
+                <button type="submit" class="btn btn-primary">Send Message <i class="fas fa-paper-plane"></i></button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Shreyasi Mirdha. Crafted with precision.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
